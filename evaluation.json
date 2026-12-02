@@ -1,0 +1,146 @@
+{
+  "dataset": "8 hand-labeled queries, 12 synthetic jobs; development benchmark, not held-out",
+  "mode": "Concept-aware sparse retrieval",
+  "keyword": {
+    "recall_at_3": 0.875,
+    "mrr": 1.0
+  },
+  "retrieval": {
+    "recall_at_3": 1.0,
+    "mrr": 1.0
+  },
+  "cases": [
+    {
+      "query": "build autonomous assistants that call tools",
+      "relevant": [
+        "j01",
+        "j11"
+      ],
+      "keyword_top3": [
+        "j01",
+        "j11",
+        "j03"
+      ],
+      "retrieval_top3": [
+        "j11",
+        "j01",
+        "j02"
+      ]
+    },
+    {
+      "query": "ranking documents by meaning",
+      "relevant": [
+        "j02"
+      ],
+      "keyword_top3": [
+        "j02",
+        "j05",
+        "j01"
+      ],
+      "retrieval_top3": [
+        "j02",
+        "j01",
+        "j05"
+      ]
+    },
+    {
+      "query": "relational data and application programming interfaces",
+      "relevant": [
+        "j06",
+        "j10"
+      ],
+      "keyword_top3": [
+        "j06",
+        "j03",
+        "j07"
+      ],
+      "retrieval_top3": [
+        "j06",
+        "j10",
+        "j08"
+      ]
+    },
+    {
+      "query": "event streams and ETL",
+      "relevant": [
+        "j08"
+      ],
+      "keyword_top3": [
+        "j08",
+        "j01",
+        "j02"
+      ],
+      "retrieval_top3": [
+        "j08",
+        "j01",
+        "j02"
+      ]
+    },
+    {
+      "query": "accessible web components and CSS",
+      "relevant": [
+        "j03",
+        "j07"
+      ],
+      "keyword_top3": [
+        "j07",
+        "j03",
+        "j11"
+      ],
+      "retrieval_top3": [
+        "j07",
+        "j11",
+        "j03"
+      ]
+    },
+    {
+      "query": "automated tests and continuous integration",
+      "relevant": [
+        "j12"
+      ],
+      "keyword_top3": [
+        "j12",
+        "j06",
+        "j03"
+      ],
+      "retrieval_top3": [
+        "j12",
+        "j06",
+        "j07"
+      ]
+    },
+    {
+      "query": "dense vectors and language model outputs",
+      "relevant": [
+        "j02",
+        "j09"
+      ],
+      "keyword_top3": [
+        "j09",
+        "j05",
+        "j01"
+      ],
+      "retrieval_top3": [
+        "j09",
+        "j05",
+        "j02"
+      ]
+    },
+    {
+      "query": "explainable job recommendations",
+      "relevant": [
+        "j05"
+      ],
+      "keyword_top3": [
+        "j05",
+        "j01",
+        "j02"
+      ],
+      "retrieval_top3": [
+        "j05",
+        "j01",
+        "j02"
+      ]
+    }
+  ]
+}
